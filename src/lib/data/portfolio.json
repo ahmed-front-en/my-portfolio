@@ -1,0 +1,43 @@
+{
+  "name": "Your Name",
+  "title": "Full Stack Developer",
+  "bio": "A passionate full-stack developer with expertise in building modern web applications. I love creating elegant solutions to complex problems and continuously learning new technologies.",
+  "email": "your.email@example.com",
+  "github": "https://github.com/yourusername",
+  "linkedin": "https://linkedin.com/in/yourusername",
+  "skills": [
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Node.js",
+    "Python",
+    "Tailwind CSS",
+    "PostgreSQL",
+    "Git",
+    "Docker"
+  ],
+  "projects": [
+    {
+      "title": "Project One",
+      "description": "A modern web application built with Next.js and React, featuring real-time data visualization and user authentication.",
+      "tech": ["Next.js", "TypeScript", "Tailwind", "PostgreSQL"],
+      "liveUrl": "https://project-one.com",
+      "githubUrl": "https://github.com/yourusername/project-one"
+    },
+    {
+      "title": "Project Two",
+      "description": "Full-stack e-commerce platform with inventory management, payment processing, and admin dashboard.",
+      "tech": ["React", "Node.js", "Express", "MongoDB"],
+      "liveUrl": "https://project-two.com",
+      "githubUrl": "https://github.com/yourusername/project-two"
+    },
+    {
+      "title": "Project Three",
+      "description": "Mobile-first portfolio website with AI-powered chat functionality and smooth animations.",
+      "tech": ["Next.js", "Framer Motion", "OpenRouter API"],
+      "liveUrl": "https://project-three.com",
+      "githubUrl": "https://github.com/yourusername/project-three"
+    }
+  ]
+}
