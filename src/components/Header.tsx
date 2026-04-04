@@ -13,7 +13,7 @@ export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <header className="border-b">
+    <header className="sticky top-0 z-50 glass-morphism">
       <div className="container mx-auto px-4 py-4 flex items-center justify-between">
         <Link href="/" className="text-xl font-bold">
           My Portfolio
@@ -37,7 +37,7 @@ export default function Header() {
       </div>
 
       {isOpen && (
-        <nav className="md:hidden border-t flex flex-col">
+        <nav className="md:hidden bg-secondary/95 backdrop-blur-lg flex flex-col border-t border-primary/10">
           {navLinks.map((link) => (
             <Link
               key={link.href}
